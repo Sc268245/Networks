@@ -102,16 +102,18 @@ public class NetworkControlX extends NetworkDirectional {
 
         final Material material = targetBlock.getType();
 
+        // Skip unbreakable or air
         if (material.getHardness() < 0 || material.isAir()) {
             return;
         }
 
+        // Skip slimefun machines
         final SlimefunItem slimefunItem = BlockStorage.check(targetBlock);
-
         if (slimefunItem != null) {
             return;
         }
 
+        // Template filtering
         final ItemStack templateStack = blockMenu.getItemInSlot(TEMPLATE_SLOT);
         boolean mustMatch = templateStack != null && !templateStack.getType().isAir();
 
@@ -121,6 +123,7 @@ public class NetworkControlX extends NetworkDirectional {
             return;
         }
 
+        // Protection check
         final UUID uuid = UUID.fromString(BlockStorage.getLocationInfo(blockMenu.getLocation(), OWNER_KEY));
         final OfflinePlayer offlinePlayer = Bukkit.getOfflinePlayer(uuid);
 
@@ -128,10 +131,18 @@ public class NetworkControlX extends NetworkDirectional {
             return;
         }
 
+        // --- FIX HERE: ignore non-item blocks (LAVA, WATER, FIRE, etc.) ---
+        if (!material.isItem()) {
+            this.blockCache.add(targetPosition);
+            return;
+        }
+
+        // Safe item drop creation
         final ItemStack resultStack = new ItemStack(material, 1);
 
         definition.getNode().getRoot().addItemStack(resultStack);
 
+        // Break block logic
         if (resultStack.getAmount() == 0) {
             this.blockCache.add(targetPosition);
             Bukkit.getScheduler().runTask(Networks.getInstance(), bukkitTask -> {

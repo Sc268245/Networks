@@ -255,7 +255,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         OPTIC_GLASS.getItem(), OPTIC_CABLE.getItem(), OPTIC_GLASS.getItem(),
-                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_MANAGER.item(), OPTIC_CABLE.getItem(),
+                        OPTIC_CABLE.getItem(), SlimefunItems.HARDENED_GLASS.item(), OPTIC_CABLE.getItem(),
                         OPTIC_GLASS.getItem(), OPTIC_CABLE.getItem(), OPTIC_GLASS.getItem(),
                 }
         );
@@ -266,7 +266,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         OPTIC_GLASS.getItem(), OPTIC_CABLE.getItem(), OPTIC_GLASS.getItem(),
-                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_CONNECTOR_NODE.item(), OPTIC_CABLE.getItem(),
+                        OPTIC_CABLE.getItem(), SlimefunItems.ELECTRO_MAGNET.item(), OPTIC_CABLE.getItem(),
                         OPTIC_GLASS.getItem(), OPTIC_CABLE.getItem(), OPTIC_GLASS.getItem(),
                 },
                 StackUtils.getAsQuantity(NetworksSlimefunItemStacks.NETWORK_BRIDGE.item(), 8)
@@ -278,7 +278,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
-                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_MOTOR.item(), OPTIC_CABLE.getItem(),
+                        OPTIC_CABLE.getItem(), SlimefunItems.ELECTRIC_MOTOR.item(), OPTIC_CABLE.getItem(),
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
                 }
         );
@@ -289,7 +289,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
-                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_INPUT_NODE.item(), OPTIC_CABLE.getItem(),
+                        OPTIC_CABLE.getItem(), SlimefunItems.HEATING_COIL.item(), OPTIC_CABLE.getItem(),
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
                 }
         );
@@ -300,7 +300,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
-                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_OUTPUT_NODE_2.item(), OPTIC_CABLE.getItem(),
+                        OPTIC_CABLE.getItem(), SlimefunItems.CARGO_MOTOR.item(), OPTIC_CABLE.getItem(),
                         NETWORK_BRIDGE.getItem(), OPTIC_CABLE.getItem(), NETWORK_BRIDGE.getItem(),
                 }
         );
@@ -548,7 +548,7 @@ public class NetworkSlimefunItems {
                 NetworkQuantumWorkbench.TYPE,
                 new ItemStack[]{
                         SlimefunItems.REINFORCED_PLATE.item(), SlimefunItems.BLISTERING_INGOT_2.item(), SlimefunItems.REINFORCED_PLATE.item(),
-                        SlimefunItems.CARGO_CONNECTOR_NODE.item(), NETWORK_QUANTUM_STORAGE_6.getItem(), SlimefunItems.CARGO_CONNECTOR_NODE.item(),
+                        SlimefunItems.CARGO_MOTOR.item(), NETWORK_QUANTUM_STORAGE_6.getItem(), SlimefunItems.CARGO_MOTOR.item(),
                         SlimefunItems.REINFORCED_PLATE.item(), SlimefunItems.BLISTERING_INGOT_2.item(), SlimefunItems.REINFORCED_PLATE.item()
                 },
                 NetworkQuantumStorage.getSizes()[6]
@@ -560,7 +560,7 @@ public class NetworkSlimefunItems {
                 NetworkQuantumWorkbench.TYPE,
                 new ItemStack[]{
                         OPTIC_GLASS.getItem(), SlimefunItems.BLISTERING_INGOT_3.item(), OPTIC_GLASS.getItem(),
-                        SlimefunItems.CARGO_MANAGER.item(), NETWORK_QUANTUM_STORAGE_7.getItem(), SlimefunItems.CARGO_MANAGER.item(),
+                        SlimefunItems.HARDENED_GLASS.item(), NETWORK_QUANTUM_STORAGE_7.getItem(), SlimefunItems.HARDENED_GLASS.item(),
                         OPTIC_GLASS.getItem(), SlimefunItems.BLISTERING_INGOT_3.item(), OPTIC_GLASS.getItem()
                 },
                 NetworkQuantumStorage.getSizes()[7]
@@ -655,7 +655,7 @@ public class NetworkSlimefunItems {
                 RecipeType.ENHANCED_CRAFTING_TABLE,
                 new ItemStack[]{
                         SlimefunItems.BASIC_CIRCUIT_BOARD.item(), SlimefunItems.ANDROID_MEMORY_CORE.item(), SlimefunItems.BASIC_CIRCUIT_BOARD.item(),
-                        SlimefunItems.BASIC_CIRCUIT_BOARD.item(), SlimefunItems.ENHANCED_AUTO_CRAFTER.item(), SlimefunItems.BASIC_CIRCUIT_BOARD.item(),
+                        SlimefunItems.BASIC_CIRCUIT_BOARD.item(), SlimefunItems.CARGO_MOTOR.item(), SlimefunItems.BASIC_CIRCUIT_BOARD.item(),
                         SlimefunItems.BASIC_CIRCUIT_BOARD.item(), SlimefunItems.CARGO_MOTOR.item(), SlimefunItems.BASIC_CIRCUIT_BOARD.item()
                 }
         );
@@ -667,7 +667,7 @@ public class NetworkSlimefunItems {
                 new ItemStack[]{
                         OPTIC_GLASS.getItem(), OPTIC_CABLE.getItem(), OPTIC_GLASS.getItem(),
                         OPTIC_CABLE.getItem(), SIMPLE_NANOBOTS.getItem(), OPTIC_CABLE.getItem(),
-                        OPTIC_GLASS.getItem(), SlimefunItems.ENHANCED_AUTO_CRAFTER.item(), OPTIC_GLASS.getItem(),
+                        OPTIC_GLASS.getItem(), SlimefunItems.CARGO_MOTOR.item(), OPTIC_GLASS.getItem(),
                 },
                 64,
                 false
